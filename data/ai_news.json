@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-13",
-  "weekday": "周日",
+  "date": "2026-12-14",
+  "weekday": "周一",
   "categories": [
     {
       "name": "热门话题",
       "icon": "🔥",
       "items": [
         {
-          "title": "南京大屠杀",
-          "summary": "【沸】114万热度 南京大屠杀",
-          "url": "https://s.weibo.com/weibo?q=南京大屠杀"
+          "title": "法拉第未来正式退出整车制造业务",
+          "summary": "109万热度 法拉第未来正式退出整车制造业务",
+          "url": "https://s.weibo.com/weibo?q=法拉第未来正式退出整车制造业务"
         },
         {
-          "title": "今年国家公祭仪式没有幸存者到场",
-          "summary": "81万热度 今年国家公祭仪式没有幸存者到场",
-          "url": "https://s.weibo.com/weibo?q=今年国家公祭仪式没有幸存者到场"
+          "title": "文班亚马绝杀超时",
+          "summary": "【新】108万热度 文班亚马绝杀超时",
+          "url": "https://s.weibo.com/weibo?q=文班亚马绝杀超时"
         },
         {
-          "title": "9图了解G20知识点",
-          "summary": "80万热度 9图了解G20知识点",
-          "url": "https://s.weibo.com/weibo?q=9图了解G20知识点"
+          "title": "多方救援力量集结赶往震区",
+          "summary": "【新】106万热度 多方救援力量集结赶往震区",
+          "url": "https://s.weibo.com/weibo?q=多方救援力量集结赶往震区"
         },
         {
-          "title": "孙颖莎鹰眼挑战成功",
-          "summary": "【新】79万热度 孙颖莎鹰眼挑战成功",
-          "url": "https://s.weibo.com/weibo?q=孙颖莎鹰眼挑战成功"
+          "title": "贾跃亭不造车了",
+          "summary": "【新】106万热度 贾跃亭不造车了",
+          "url": "https://s.weibo.com/weibo?q=贾跃亭不造车了"
         },
         {
-          "title": "这是今日的南京",
-          "summary": "【新】77万热度 这是今日的南京",
-          "url": "https://s.weibo.com/weibo?q=这是今日的南京"
+          "title": "贾跃亭称美国造车12年投近40亿美元",
+          "summary": "【新】104万热度 贾跃亭称美国造车12年投近40亿美元",
+          "url": "https://s.weibo.com/weibo?q=贾跃亭称美国造车12年投近40亿美元"
         },
         {
-          "title": "军队文职",
-          "summary": "【新】76万热度 军队文职",
-          "url": "https://s.weibo.com/weibo?q=军队文职"
+          "title": "甘肃会宁地震已致39人遇难",
+          "summary": "【沸】104万热度 甘肃会宁地震已致39人遇难",
+          "url": "https://s.weibo.com/weibo?q=甘肃会宁地震已致39人遇难"
         },
         {
-          "title": "孙颖莎4比1胜蒯曼",
-          "summary": "【新】73万热度 孙颖莎4比1胜蒯曼",
-          "url": "https://s.weibo.com/weibo?q=孙颖莎4比1胜蒯曼"
+          "title": "白银之城全球公测",
+          "summary": "103万热度 白银之城全球公测",
+          "url": "https://s.weibo.com/weibo?q=白银之城全球公测"
         },
         {
-          "title": "现在就出发4",
-          "summary": "【新】72万热度 现在就出发4",
-          "url": "https://s.weibo.com/weibo?q=现在就出发4"
+          "title": "特斯拉FSD遭俄罗斯车主破解",
+          "summary": "102万热度 特斯拉FSD遭俄罗斯车主破解",
+          "url": "https://s.weibo.com/weibo?q=特斯拉FSD遭俄罗斯车主破解"
         }
       ]
     },
