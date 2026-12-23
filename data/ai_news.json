@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-22",
-  "weekday": "周二",
+  "date": "2026-12-23",
+  "weekday": "周三",
   "categories": [
     {
       "name": "热门话题",
       "icon": "🔥",
       "items": [
         {
-          "title": "司马懿直播被封禁",
-          "summary": "【热】22万热度 司马懿直播被封禁",
-          "url": "https://s.weibo.com/weibo?q=司马懿直播被封禁"
+          "title": "程序员被AI烤到0.74",
+          "summary": "【热】20万热度 程序员被AI烤到0.74",
+          "url": "https://s.weibo.com/weibo?q=程序员被AI烤到0.74"
         },
         {
-          "title": "中国半导体行业协会呼吁反制",
-          "summary": "【新】21万热度 中国半导体行业协会呼吁反制",
-          "url": "https://s.weibo.com/weibo?q=中国半导体行业协会呼吁反制"
+          "title": "村驴麻辣烫商品下架",
+          "summary": "【热】13万热度 村驴麻辣烫商品下架",
+          "url": "https://s.weibo.com/weibo?q=村驴麻辣烫商品下架"
         },
         {
-          "title": "多项交通重点项目取得进展",
-          "summary": "9万热度 多项交通重点项目取得进展",
-          "url": "https://s.weibo.com/weibo?q=多项交通重点项目取得进展"
+          "title": "以制度确定性提振民企信心",
+          "summary": "13万热度 以制度确定性提振民企信心",
+          "url": "https://s.weibo.com/weibo?q=以制度确定性提振民企信心"
         },
         {
-          "title": "小艺Work上线鸿蒙智能手表",
-          "summary": "7万热度 小艺Work上线鸿蒙智能手表",
-          "url": "https://s.weibo.com/weibo?q=小艺Work上线鸿蒙智能手表"
+          "title": "Anthropic宣布将对人类实施知识禁运",
+          "summary": "13万热度 Anthropic宣布将对人类实施知识禁运",
+          "url": "https://s.weibo.com/weibo?q=Anthropic宣布将对人类实施知识禁运"
         },
         {
-          "title": "王楚然 出圈",
-          "summary": "【热】6万热度 王楚然 出圈",
-          "url": "https://s.weibo.com/weibo?q=王楚然 出圈"
+          "title": "郭二娃被执行死刑",
+          "summary": "【热】9万热度 郭二娃被执行死刑",
+          "url": "https://s.weibo.com/weibo?q=郭二娃被执行死刑"
         },
         {
-          "title": "中国半导体行业协会发表最新声明",
-          "summary": "5万热度 中国半导体行业协会发表最新声明",
-          "url": "https://s.weibo.com/weibo?q=中国半导体行业协会发表最新声明"
+          "title": "赵丽颖一级演员",
+          "summary": "【热】8万热度 赵丽颖一级演员",
+          "url": "https://s.weibo.com/weibo?q=赵丽颖一级演员"
         },
         {
-          "title": "贵州懿玖跨界时尚盛典",
-          "summary": "5万热度 贵州懿玖跨界时尚盛典",
-          "url": "https://s.weibo.com/weibo?q=贵州懿玖跨界时尚盛典"
+          "title": "金靖说不去拍戏可能连配角都保不住了",
+          "summary": "【热】8万热度 金靖说不去拍戏可能连配角都保不住了",
+          "url": "https://s.weibo.com/weibo?q=金靖说不去拍戏可能连配角都保不住了"
         },
         {
-          "title": "王鸥变样了",
-          "summary": "【热】5万热度 王鸥变样了",
-          "url": "https://s.weibo.com/weibo?q=王鸥变样了"
+          "title": "山西运城一厂区爆炸",
+          "summary": "8万热度 山西运城一厂区爆炸",
+          "url": "https://s.weibo.com/weibo?q=山西运城一厂区爆炸"
         }
       ]
     },
